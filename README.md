@@ -139,10 +139,6 @@
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-### ⏱️ Weekly Coding Breakdown
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
 <div align="center">
 
 <br />
