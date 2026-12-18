@@ -114,6 +114,11 @@
 
 <br />
 
+<!-- Animated Telemetry Pulse Strip -->
+<img src="./assets/telemetry-pulse.svg?v=1" width="100%" alt="Live Telemetry Stream" />
+
+<br />
+
 <!-- Self-Hosted Live GitHub Metrics (Never Goes Down) -->
 <img src="./assets/github-metrics.svg" width="100%" alt="Jay Prakash Live GitHub Metrics" />
 
@@ -135,7 +140,8 @@
 
 </div>
 
-### ⚡ Live Recent Activity
+<!-- Animated Activity Radar Header -->
+<img src="./assets/activity-radar.svg?v=1" width="100%" alt="Live Recent Activity Radar" />
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
