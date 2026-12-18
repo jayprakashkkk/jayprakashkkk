@@ -32,11 +32,41 @@
 <!-- 02 // TECH ARSENAL & ENGINEERING PILLARS -->
 <img src="./assets/section-stack.svg" width="100%" alt="02 Tech Arsenal & Engineering Pillars" />
 <img src="./assets/focus-areas.svg" width="100%" alt="Core Engineering Pillars" />
-<img src="./assets/tech-matrix.svg" width="100%" alt="Tech Arsenal Bento Matrix" />
+</div>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,cpp,java,git,github,cloudflare,mysql,vscode&theme=dark&perline=8" alt="Tech Stack" />
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><b>💻 LANGUAGES</b></p>
+      <img src="https://skillicons.dev/icons?i=java,js,python,c,cpp,html,css&theme=dark" alt="Languages" />
+      <br />
+      <sub>Java • JavaScript • Python • C • C++ • HTML5 • CSS3</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><b>⚡ FRAMEWORKS &amp; LIBRARIES</b></p>
+      <img src="https://skillicons.dev/icons?i=react,spring,nodejs,tailwind,vite&theme=dark" alt="Frameworks and Libraries" />
+      <br />
+      <sub>React • Spring Boot • Node.js • Tailwind CSS • Vite</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><b>🗄️ DATABASES &amp; CLOUD SERVICES</b></p>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,cloudflare&theme=dark" alt="Databases and Cloud Services" />
+      <br />
+      <sub>PostgreSQL • MySQL • MongoDB • Supabase • Neon • Cloudflare</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><b>🛠️ DEVOPS, CLOUD &amp; TOOLING</b></p>
+      <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode&theme=dark" alt="DevOps, Cloud and Tooling" />
+      <br />
+      <sub>Railway • Git • GitHub • Postman • Docker • VS Code</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
 
 <img src="./assets/wave-divider.svg" width="100%" alt="Animated Wave Divider" />
 
