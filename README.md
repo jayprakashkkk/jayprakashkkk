@@ -32,69 +32,7 @@
 <!-- 02 // TECH ARSENAL & ENGINEERING PILLARS -->
 <img src="./assets/section-stack.svg" width="100%" alt="02 Tech Arsenal & Engineering Pillars" />
 <img src="./assets/focus-areas.svg" width="100%" alt="Core Engineering Pillars" />
-</div>
-<br />
-
-</div>
-
-<br />
-
-<!-- ROW 1: LANGUAGES & FRAMEWORKS -->
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <br />
-      <img src="https://img.shields.io/badge/01-LANGUAGES-0b1120?style=for-the-badge&labelColor=38bdf8" alt="Languages" />
-      <br /><br />
-      <img src="https://skillicons.dev/icons?i=java,js,python,c,cpp,html,css&theme=dark" height="38" alt="Languages Icons" />
-      <br /><br />
-      <sub>Java • JavaScript • Python • C • C++ • HTML5 • CSS3</sub>
-      <br /><br />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <br />
-      <img src="https://img.shields.io/badge/02-FRAMEWORKS_%26_LIBRARIES-0b1120?style=for-the-badge&labelColor=a855f7" alt="Frameworks and Libraries" />
-      <br /><br />
-      <img src="https://skillicons.dev/icons?i=react,spring,nodejs,tailwind,vite&theme=dark" height="38" alt="Frameworks Icons" />
-      <br /><br />
-      <sub>React • Spring Boot • Node.js • Tailwind CSS • Vite</sub>
-      <br /><br />
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<!-- ROW 2: DATABASES & DEVOPS -->
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <br />
-      <img src="https://img.shields.io/badge/03-DATABASES_%26_CLOUD_SERVICES-0b1120?style=for-the-badge&labelColor=10b981" alt="Databases and Cloud Services" />
-      <br /><br />
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,cloudflare&theme=dark" height="38" alt="Databases Icons" />
-      <br /><br />
-      <sub>PostgreSQL • MySQL • MongoDB<br />Supabase • Neon • Cloudflare</sub>
-      <br /><br />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <br />
-      <img src="https://img.shields.io/badge/04-DEVOPS%2C_CLOUD_%26_TOOLING-0b1120?style=for-the-badge&labelColor=ec4899" alt="DevOps Cloud and Tooling" />
-      <br /><br />
-      <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode&theme=dark" height="38" alt="DevOps Icons" />
-      <br /><br />
-      <sub>Railway • Git • GitHub • Postman • Docker • VS Code</sub>
-      <br /><br />
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-
-
-
-<div align="center">
-
+<img src="./assets/tech-matrix.svg?v=2" width="100%" alt="Tech Arsenal Logo Grid" />
 
 <img src="./assets/wave-divider.svg" width="100%" alt="Animated Wave Divider" />
 
