@@ -24,7 +24,7 @@
 
 <!-- 01 // ABOUT ME -->
 <img src="./assets/section-about.svg" width="100%" alt="01 About Me & Developer Profile" />
-<img src="./assets/terminal-about.svg" width="100%" alt="Jay Prakash Developer Terminal Card" />
+<img src="./assets/terminal-about.svg?v=2" width="100%" alt="Jay Prakash Developer Terminal Card" />
 <img src="./assets/dev-workflow.svg" width="100%" alt="Engineering Workflow Pipeline" />
 
 <img src="./assets/wave-divider.svg" width="100%" alt="Animated Wave Divider" />
@@ -114,6 +114,11 @@
 
 <br />
 
+<!-- Self-Hosted Live GitHub Metrics (Never Goes Down) -->
+<img src="./assets/github-metrics.svg" width="100%" alt="Jay Prakash Live GitHub Metrics" />
+
+<br />
+
 <!-- Live Animated Contribution Snake -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake-dark.svg" />
@@ -128,8 +133,20 @@
   <img src="https://streak-stats.demolab.com/?user=jayprakashkkk&theme=tokyonight&hide_border=false&background=0b1120&border=1e293b" alt="GitHub Streak" />
 </p>
 
+</div>
+
+### ⚡ Live Recent Activity
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+### ⏱️ Weekly Coding Breakdown
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
+<div align="center">
+
 <br />
 
-<img src="./assets/footer-wave.svg" width="100%" alt="Jay Prakash Animated Footer Wave" />
+<img src="./assets/footer-wave.svg?v=2" width="100%" alt="Jay Prakash Animated Footer Wave" />
 
 </div>
