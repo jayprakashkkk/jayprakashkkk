@@ -33,37 +33,52 @@
 <img src="./assets/section-stack.svg" width="100%" alt="02 Tech Arsenal & Engineering Pillars" />
 <img src="./assets/focus-areas.svg" width="100%" alt="Core Engineering Pillars" />
 </div>
+<br />
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <p><b>💻 LANGUAGES</b></p>
-      <img src="https://skillicons.dev/icons?i=java,js,python,c,cpp,html,css&theme=dark" alt="Languages" />
-      <br />
-      <sub>Java • JavaScript • Python • C • C++ • HTML5 • CSS3</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <p><b>⚡ FRAMEWORKS &amp; LIBRARIES</b></p>
-      <img src="https://skillicons.dev/icons?i=react,spring,nodejs,tailwind,vite&theme=dark" alt="Frameworks and Libraries" />
-      <br />
-      <sub>React • Spring Boot • Node.js • Tailwind CSS • Vite</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <p><b>🗄️ DATABASES &amp; CLOUD SERVICES</b></p>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,cloudflare&theme=dark" alt="Databases and Cloud Services" />
-      <br />
-      <sub>PostgreSQL • MySQL • MongoDB • Supabase • Neon • Cloudflare</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <p><b>🛠️ DEVOPS, CLOUD &amp; TOOLING</b></p>
-      <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode&theme=dark" alt="DevOps, Cloud and Tooling" />
-      <br />
-      <sub>Railway • Git • GitHub • Postman • Docker • VS Code</sub>
-    </td>
-  </tr>
-</table>
+<!-- LANGUAGES -->
+<p>
+  <img src="https://img.shields.io/badge/01-LANGUAGES-0b1120?style=for-the-badge&labelColor=38bdf8" alt="Languages" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python,c,cpp,html,css&theme=dark" height="46" alt="Languages Icons" />
+</p>
+<p><sub>Java &nbsp;•&nbsp; JavaScript &nbsp;•&nbsp; Python &nbsp;•&nbsp; C &nbsp;•&nbsp; C++ &nbsp;•&nbsp; HTML5 &nbsp;•&nbsp; CSS3</sub></p>
+
+<br />
+
+<!-- FRAMEWORKS & LIBRARIES -->
+<p>
+  <img src="https://img.shields.io/badge/02-FRAMEWORKS_%26_LIBRARIES-0b1120?style=for-the-badge&labelColor=a855f7" alt="Frameworks and Libraries" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,spring,nodejs,tailwind,vite&theme=dark" height="46" alt="Frameworks Icons" />
+</p>
+<p><sub>React &nbsp;•&nbsp; Spring Boot &nbsp;•&nbsp; Node.js &nbsp;•&nbsp; Tailwind CSS &nbsp;•&nbsp; Vite</sub></p>
+
+<br />
+
+<!-- DATABASES & CLOUD SERVICES -->
+<p>
+  <img src="https://img.shields.io/badge/03-DATABASES_%26_CLOUD_SERVICES-0b1120?style=for-the-badge&labelColor=10b981" alt="Databases and Cloud Services" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,cloudflare&theme=dark" height="46" alt="Databases Icons" />
+</p>
+<p><sub>PostgreSQL &nbsp;•&nbsp; MySQL &nbsp;•&nbsp; MongoDB &nbsp;•&nbsp; Supabase &nbsp;•&nbsp; Neon &nbsp;•&nbsp; Cloudflare</sub></p>
+
+<br />
+
+<!-- DEVOPS, CLOUD & TOOLING -->
+<p>
+  <img src="https://img.shields.io/badge/04-DEVOPS%2C_CLOUD_%26_TOOLING-0b1120?style=for-the-badge&labelColor=ec4899" alt="DevOps Cloud and Tooling" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode&theme=dark" height="46" alt="DevOps Icons" />
+</p>
+<p><sub>Railway &nbsp;•&nbsp; Git &nbsp;•&nbsp; GitHub &nbsp;•&nbsp; Postman &nbsp;•&nbsp; Docker &nbsp;•&nbsp; VS Code</sub></p>
+
+<br />
+
 
 <div align="center">
 
