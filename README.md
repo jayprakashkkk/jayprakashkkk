@@ -145,6 +145,10 @@
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
+<h3>⏱️ Weekly Coding Breakdown</h3>
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
 <div align="center">
 
 <br />
