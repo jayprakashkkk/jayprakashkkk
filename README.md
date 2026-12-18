@@ -121,29 +121,12 @@
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jayprakashkkk&theme=tokyo-night&area=true&hide_border=false&bg_color=0b1120&color=38bdf8&line=a855f7&point=ec4899&border_color=1e293b" width="100%" alt="Jay's Contribution Activity Graph" />
+<br />
 
-<!-- Streak Stats -->
+<!-- GitHub Streak Stats -->
 <p>
   <img src="https://streak-stats.demolab.com/?user=jayprakashkkk&theme=tokyonight&hide_border=false&background=0b1120&border=1e293b" alt="GitHub Streak" />
 </p>
-
-</div>
-
-<!-- Stats & Top Languages -->
-<table width="100%">
-  <tr>
-    <td width="55%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=jayprakashkkk&show_icons=true&theme=tokyonight&hide_border=false&count_private=true&bg_color=0b1120&border_color=1e293b" alt="Jay's GitHub Stats" width="100%" />
-    </td>
-    <td width="45%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayprakashkkk&layout=compact&theme=tokyonight&hide_border=false&bg_color=0b1120&border_color=1e293b" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<div align="center">
 
 <br />
 
