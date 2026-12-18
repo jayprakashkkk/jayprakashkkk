@@ -133,3 +133,237 @@
 <img src="./assets/footer-wave.svg" width="100%" alt="Jay Prakash Animated Footer Wave" />
 
 </div>
+
+<!-- FULL-PAGE ANIMATED CYBER BACKGROUND -->
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #040714;
+    color: #f8fafc;
+  }
+
+  #cyber-bg {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 0%, #0f172a 0%, #040714 70%);
+  }
+
+  /* Moving Neon Aurora Orbs */
+  .aurora-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: 0.38;
+    will-change: transform;
+  }
+
+  .orb-cyan {
+    width: 48vw;
+    height: 48vw;
+    top: -15%;
+    left: -10%;
+    background: #38bdf8;
+    animation: driftCyan 14s ease-in-out infinite alternate;
+  }
+
+  .orb-purple {
+    width: 45vw;
+    height: 45vw;
+    bottom: -18%;
+    right: -10%;
+    background: #a855f7;
+    animation: driftPurple 16s ease-in-out infinite alternate;
+  }
+
+  .orb-pink {
+    width: 34vw;
+    height: 34vw;
+    top: 35%;
+    left: 42%;
+    background: #ec4899;
+    opacity: 0.22;
+    animation: driftPink 18s ease-in-out infinite alternate;
+  }
+
+  /* Subtle Cyber Perspective Grid */
+  .cyber-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(168, 85, 247, 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at center, black 35%, transparent 85%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 35%, transparent 85%);
+  }
+
+  #cyber-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  @keyframes driftCyan {
+    0%   { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(12vw, 10vh) scale(1.18); }
+  }
+
+  @keyframes driftPurple {
+    0%   { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(-14vw, -8vh) scale(1.15); }
+  }
+
+  @keyframes driftPink {
+    0%   { transform: translate(-8vw, 6vh) scale(0.95); }
+    100% { transform: translate(10vw, -10vh) scale(1.2); }
+  }
+</style>
+
+<div id="cyber-bg" aria-hidden="true">
+  <div class="aurora-orb orb-cyan"></div>
+  <div class="aurora-orb orb-purple"></div>
+  <div class="aurora-orb orb-pink"></div>
+  <div class="cyber-grid"></div>
+  <canvas id="cyber-canvas"></canvas>
+</div>
+
+<script>
+  (() => {
+    const canvas = document.getElementById("cyber-canvas");
+    const ctx = canvas.getContext("2d");
+
+    const COLORS = ["#38bdf8", "#a855f7", "#ec4899", "#22d3ee"];
+    const mouse = { x: null, y: null, radius: 160 };
+
+    let w = 0, h = 0, dpr = 1;
+    let particles = [];
+    let time = 0;
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth;
+      h = window.innerHeight;
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      initParticles();
+    }
+
+    function initParticles() {
+      const count = Math.min(85, Math.max(35, Math.floor((w * h) / 16000)));
+      particles = Array.from({ length: count }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.65,
+        vy: (Math.random() - 0.5) * 0.65,
+        r: Math.random() * 2.2 + 1,
+        color: COLORS[Math.floor(Math.random() * COLORS.length)],
+        pulse: Math.random() * Math.PI * 2
+      }));
+    }
+
+    function drawWaves() {
+      const waves = [
+        { amp: 42, freq: 0.0022, speed: 0.018, yOff: h * 0.48, color: "rgba(56, 189, 248, 0.22)" },
+        { amp: 55, freq: 0.0017, speed: -0.014, yOff: h * 0.54, color: "rgba(168, 85, 247, 0.20)" },
+        { amp: 30, freq: 0.0028, speed: 0.024, yOff: h * 0.60, color: "rgba(236, 72, 153, 0.14)" }
+      ];
+
+      waves.forEach((wave) => {
+        ctx.beginPath();
+        for (let x = 0; x <= w; x += 12) {
+          const y =
+            wave.yOff +
+            Math.sin(x * wave.freq + time * wave.speed) * wave.amp +
+            Math.cos(x * wave.freq * 0.5 - time * wave.speed * 0.7) * (wave.amp * 0.45);
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.strokeStyle = wave.color;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      });
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, w, h);
+      time += 1;
+
+      drawWaves();
+
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.pulse += 0.03;
+
+        if (p.x < 0 || p.x > w) p.vx *= -1;
+        if (p.y < 0 || p.y > h) p.vy *= -1;
+
+        // Subtle mouse attraction
+        if (mouse.x !== null) {
+          const dx = mouse.x - p.x;
+          const dy = mouse.y - p.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < mouse.radius && dist > 1) {
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - dist / mouse.radius) * 0.45})`;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+
+        // Particle-to-particle links
+        for (let j = i + 1; j < particles.length; j++) {
+          const p2 = particles[j];
+          const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+          if (dist < 130) {
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.strokeStyle = `rgba(168, 85, 247, ${(1 - dist / 130) * 0.25})`;
+            ctx.lineWidth = 0.9;
+            ctx.stroke();
+          }
+        }
+
+        // Glowing dot
+        const glowRadius = p.r + Math.sin(p.pulse) * 0.6;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, Math.max(0.8, glowRadius), 0, Math.PI * 2);
+        ctx.fillStyle = p.color;
+        ctx.shadowColor = p.color;
+        ctx.shadowBlur = 10;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    window.addEventListener("resize", resize);
+    window.addEventListener("mousemove", (e) => {
+      mouse.x = e.clientX;
+      mouse.y = e.clientY;
+    });
+    window.addEventListener("mouseleave", () => {
+      mouse.x = null;
+      mouse.y = null;
+    });
+
+    resize();
+    animate();
+  })();
+</script>
+
