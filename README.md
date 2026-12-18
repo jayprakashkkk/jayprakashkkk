@@ -112,22 +112,24 @@
 <img src="./assets/section-stats.svg" width="100%" alt="04 GitHub Telemetry & Live Statistics" />
 <img src="./assets/achievements.svg" width="100%" alt="Jay's Developer Achievements & Milestones" />
 
-<!-- GitHub Trophies -->
-<p>
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=jayprakashkkk&theme=tokyonight&no-frame=false&no-bg=false&margin-w=6&row=1&column=6" width="100%" alt="GitHub Trophies" />
-  </a>
-</p>
+<br />
 
 <!-- Live Animated Contribution Snake -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake.svg" width="100%" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
 <!-- Activity Graph -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=jayprakashkkk&theme=tokyo-night&area=true&hide_border=false&bg_color=0b1120&color=38bdf8&line=a855f7&point=ec4899&border_color=1e293b" width="100%" alt="Jay's Contribution Activity Graph" />
+
+<!-- Streak Stats -->
+<p>
+  <img src="https://streak-stats.demolab.com/?user=jayprakashkkk&theme=tokyonight&hide_border=false&background=0b1120&border=1e293b" alt="GitHub Streak" />
+</p>
+
+</div>
 
 <!-- Stats & Top Languages -->
 <table width="100%">
@@ -141,15 +143,9 @@
   </tr>
 </table>
 
-<!-- Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jayprakashkkk&theme=tokyonight&hide_border=false&background=0b1120&border=1e293b" alt="GitHub Streak" />
+<div align="center">
 
 <br />
-
-<!-- Dynamic Dev Quote -->
-<p>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
 
 <img src="./assets/footer-wave.svg" width="100%" alt="Jay Prakash Animated Footer Wave" />
 
