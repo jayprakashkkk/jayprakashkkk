@@ -2,7 +2,7 @@
 
 <!-- 3D Glassmorphic Hero Banner -->
 <a href="https://jayportfoliocms.pages.dev">
-  <img src="./assets/hero-banner.gif" width="100%" alt="Jay Prakash — Full-Stack Developer & AI/ML" />
+  <img src="./assets/hero-banner.svg?v=2" width="100%" alt="Jay Prakash — Full-Stack Developer & AI/ML" />
 </a>
 
 <!-- Animated Typing Subtitle -->
