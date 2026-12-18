@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0d1528" />
+      <stop offset="100%" stop-color="#070b14" />
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glowP" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="clipP">
+      <rect x="1" y="1" width="1198" height="108" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .lbl { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; font-weight: 700; letter-spacing: 2px; fill: #94a3b8; }
+    .val { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 700; fill: #e2e8f0; }
+    .live { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #38bdf8; }
+  </style>
+
+  <g clip-path="url(#clipP)">
+    <rect x="1" y="1" width="1198" height="108" rx="14" fill="url(#bgPulse)" />
+
+    
+    <path d="M 0 66 L 260 66 L 295 32 L 325 90 L 355 48 L 385 66 L 780 66 L 815 36 L 845 86 L 875 52 L 905 66 L 1200 66" fill="none" stroke="#1e293b" stroke-width="2" />
+    <path d="M 0 66 L 260 66 L 295 32 L 325 90 L 355 48 L 385 66 L 780 66 L 815 36 L 845 86 L 875 52 L 905 66 L 1200 66" fill="none" stroke="url(#beamGrad)" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="260 1200" filter="url(#glowP)">
+      <animate attributeName="stroke-dashoffset" from="1460" to="0" dur="3.4s" repeatCount="indefinite" />
+    </path>
+
+    
+    <text x="34" y="34" class="lbl">TELEMETRY STREAM</text>
+    <circle cx="212" cy="30" r="4.5" fill="#22c55e" filter="url(#glowP)">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="224" y="34" class="live">SYNCED</text>
+
+    <text x="600" y="34" text-anchor="middle" class="val">METRICS  •  SNAKE  •  STREAK</text>
+
+    <rect x="1028" y="18" width="138" height="24" rx="12" fill="#0f172a" stroke="#334155" />
+    <text x="1097" y="34" text-anchor="middle" class="live">AUTO-UPDATED</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="108" rx="14" fill="none" stroke="#1e293b" stroke-width="1.2" />
+</svg>
