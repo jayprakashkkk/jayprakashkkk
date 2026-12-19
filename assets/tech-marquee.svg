@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Scrolling Tech Stack Marquee">
+  <defs>
+    <linearGradient id="mqBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060a14" />
+      <stop offset="50%" stop-color="#0e172a" />
+      <stop offset="100%" stop-color="#060a14" />
+    </linearGradient>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060a14" stop-opacity="1" />
+      <stop offset="100%" stop-color="#060a14" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060a14" stop-opacity="0" />
+      <stop offset="100%" stop-color="#060a14" stop-opacity="1" />
+    </linearGradient>
+    <clipPath id="mqClip">
+      <rect x="2" y="2" width="1196" height="68" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .chipText {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      fill: #e2e8f0;
+    }
+  </style>
+
+  <g clip-path="url(#mqClip)">
+    <rect x="0" y="0" width="1200" height="72" fill="url(#mqBg)" />
+
+    <!-- Infinite Scrolling Track (width = 1680px repeated twice seamlessly) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0,0" to="-1680,0" dur="22s" repeatCount="indefinite" />
+
+      <!-- Set 1 -->
+      <g transform="translate(0, 18)">
+        <g transform="translate(0,0)"><rect width="120" height="36" rx="18" fill="#0f172a" stroke="#f97316" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#f97316" /><text x="34" y="22.5" class="chipText">HTML5</text></g>
+        <g transform="translate(140,0)"><rect width="112" height="36" rx="18" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#38bdf8" /><text x="34" y="22.5" class="chipText">CSS3</text></g>
+        <g transform="translate(272,0)"><rect width="140" height="36" rx="18" fill="#0f172a" stroke="#facc15" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#facc15" /><text x="34" y="22.5" class="chipText">JavaScript</text></g>
+        <g transform="translate(432,0)"><rect width="140" height="36" rx="18" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#60a5fa" /><text x="34" y="22.5" class="chipText">TypeScript</text></g>
+        <g transform="translate(592,0)"><rect width="116" height="36" rx="18" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#22d3ee" /><text x="34" y="22.5" class="chipText">React</text></g>
+        <g transform="translate(728,0)"><rect width="122" height="36" rx="18" fill="#0f172a" stroke="#34d399" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#34d399" /><text x="34" y="22.5" class="chipText">Python</text></g>
+        <g transform="translate(870,0)"><rect width="128" height="36" rx="18" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#a855f7" /><text x="34" y="22.5" class="chipText">AI / ML</text></g>
+        <g transform="translate(1018,0)"><rect width="126" height="36" rx="18" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#22c55e" /><text x="34" y="22.5" class="chipText">Node.js</text></g>
+        <g transform="translate(1164,0)"><rect width="132" height="36" rx="18" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#38bdf8" /><text x="34" y="22.5" class="chipText">Tailwind</text></g>
+        <g transform="translate(1316,0)"><rect width="152" height="36" rx="18" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#fb923c" /><text x="34" y="22.5" class="chipText">Cloudflare</text></g>
+        <g transform="translate(1488,0)"><rect width="102" height="36" rx="18" fill="#0f172a" stroke="#ec4899" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#ec4899" /><text x="34" y="22.5" class="chipText">Git</text></g>
+        <g transform="translate(1610,0)"><rect width="50" height="36" rx="18" fill="none" stroke="none" /><text x="25" y="23" text-anchor="middle" fill="#a855f7" font-size="18">✦</text></g>
+      </g>
+
+      <!-- Set 2 (Seamless Clone) -->
+      <g transform="translate(1680, 18)">
+        <g transform="translate(0,0)"><rect width="120" height="36" rx="18" fill="#0f172a" stroke="#f97316" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#f97316" /><text x="34" y="22.5" class="chipText">HTML5</text></g>
+        <g transform="translate(140,0)"><rect width="112" height="36" rx="18" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#38bdf8" /><text x="34" y="22.5" class="chipText">CSS3</text></g>
+        <g transform="translate(272,0)"><rect width="140" height="36" rx="18" fill="#0f172a" stroke="#facc15" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#facc15" /><text x="34" y="22.5" class="chipText">JavaScript</text></g>
+        <g transform="translate(432,0)"><rect width="140" height="36" rx="18" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#60a5fa" /><text x="34" y="22.5" class="chipText">TypeScript</text></g>
+        <g transform="translate(592,0)"><rect width="116" height="36" rx="18" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#22d3ee" /><text x="34" y="22.5" class="chipText">React</text></g>
+        <g transform="translate(728,0)"><rect width="122" height="36" rx="18" fill="#0f172a" stroke="#34d399" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#34d399" /><text x="34" y="22.5" class="chipText">Python</text></g>
+        <g transform="translate(870,0)"><rect width="128" height="36" rx="18" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#a855f7" /><text x="34" y="22.5" class="chipText">AI / ML</text></g>
+        <g transform="translate(1018,0)"><rect width="126" height="36" rx="18" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#22c55e" /><text x="34" y="22.5" class="chipText">Node.js</text></g>
+        <g transform="translate(1164,0)"><rect width="132" height="36" rx="18" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#38bdf8" /><text x="34" y="22.5" class="chipText">Tailwind</text></g>
+        <g transform="translate(1316,0)"><rect width="152" height="36" rx="18" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#fb923c" /><text x="34" y="22.5" class="chipText">Cloudflare</text></g>
+        <g transform="translate(1488,0)"><rect width="102" height="36" rx="18" fill="#0f172a" stroke="#ec4899" stroke-opacity="0.7" /><circle cx="20" cy="18" r="5" fill="#ec4899" /><text x="34" y="22.5" class="chipText">Git</text></g>
+        <g transform="translate(1610,0)"><rect width="50" height="36" rx="18" fill="none" stroke="none" /><text x="25" y="23" text-anchor="middle" fill="#a855f7" font-size="18">✦</text></g>
+      </g>
+    </g>
+
+    <!-- Soft Edge Vignettes -->
+    <rect x="0" y="0" width="90" height="72" fill="url(#fadeLeft)" />
+    <rect x="1110" y="0" width="90" height="72" fill="url(#fadeRight)" />
+  </g>
+
+  <rect x="2" y="2" width="1196" height="68" rx="14" fill="none" stroke="#1e293b" stroke-width="1.2" />
+</svg>
