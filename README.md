@@ -115,7 +115,7 @@
 <br />
 
 <!-- Animated Telemetry Pulse Strip -->
-<img src="./assets/telemetry-pulse.svg?v=1" width="100%" alt="Live Telemetry Stream" />
+<img src="./assets/telemetry-pulse.svg?v=4" width="100%" alt="Live Telemetry Stream" />
 
 <br />
 
@@ -141,7 +141,7 @@
 </div>
 
 <!-- Animated Activity Radar Header -->
-<img src="./assets/activity-radar.svg?v=1" width="100%" alt="Live Recent Activity Radar" />
+<img src="./assets/activity-radar.svg?v=4" width="100%" alt="Live Recent Activity Radar" />
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
@@ -153,6 +153,6 @@
 
 <br />
 
-<img src="./assets/footer-wave.svg?v=2" width="100%" alt="Jay Prakash Animated Footer Wave" />
+<img src="./assets/footer-wave.svg?v=3" width="100%" alt="Jay Prakash Animated Footer Wave" />
 
 </div>
