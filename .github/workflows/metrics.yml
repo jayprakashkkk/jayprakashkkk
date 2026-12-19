@@ -28,3 +28,22 @@ jobs:
           config_output: svg
           config_padding: 0, 8% + 0px
           base_indepth: yes
+          extras_css: |
+            svg {
+              background: linear-gradient(135deg, #070b14 0%, #0f172a 55%, #060a14 100%) !important;
+              border-radius: 16px;
+              border: 1.5px solid #1e293b;
+            }
+            .title, h1, h2, h3, h2 span {
+              color: #38bdf8 !important;
+              fill: #38bdf8 !important;
+            }
+            .field, .content, .row, .item, .label, .entry, span, p, div {
+              color: #cbd5e1 !important;
+            }
+            .icon, svg.octicon {
+              fill: #a855f7 !important;
+            }
+            .chart-bars .bar {
+              filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.5));
+            }
