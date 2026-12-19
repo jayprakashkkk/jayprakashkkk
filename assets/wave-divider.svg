@@ -32,6 +32,9 @@
     </filter>
   </defs>
 
+  <!-- Full Dark Background Bar (No White Show-Through) -->
+  <rect x="0" y="0" width="1200" height="28" rx="14" fill="#070b14" stroke="#1e293b" stroke-width="1" />
+
   <!-- Primary Neon Line -->
   <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divGrad)" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
 
