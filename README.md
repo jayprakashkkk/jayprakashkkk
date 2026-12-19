@@ -120,7 +120,7 @@
 <br />
 
 <!-- Self-Hosted Live GitHub Metrics (Never Goes Down) -->
-<img src="./assets/github-metrics-3d.svg?v=1" width="100%" alt="Jay Prakash 3D Animated GitHub Metrics" />
+<img src="./assets/github-metrics-3d.svg?v=2" width="100%" alt="Jay Prakash 3D Animated GitHub Metrics" />
 
 <br />
 
