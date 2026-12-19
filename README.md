@@ -86,8 +86,8 @@
 <!-- Animated Telemetry Pulse Strip -->
 <img src="./assets/telemetry-pulse.svg?v=3" width="100%" alt="Live Telemetry Stream" />
 
-<!-- Self-Hosted Live GitHub Metrics (Never Goes Down) -->
-<img src="./assets/github-metrics.svg" width="100%" alt="Jay Prakash Live GitHub Metrics" />
+<!-- 3D Animated Stats Stage (Full Dark Neon Background) -->
+<img src="./assets/stats-3d-stage.svg?v=1" width="100%" alt="3D Animated GitHub Stats Stage" />
 
 <!-- Live Animated Contribution Snake (Forced Dark Theme) -->
 <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake-dark.svg" width="100%" />
