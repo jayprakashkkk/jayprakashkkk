@@ -2,7 +2,7 @@
 
 <!-- 3D Glassmorphic Hero Banner -->
 <a href="https://jayportfoliocms.pages.dev">
-  <img src="./assets/hero-banner.svg?v=2" width="100%" alt="Jay Prakash — Full-Stack Developer & AI/ML" />
+  <img src="./assets/hero-banner.svg?v=3" width="100%" alt="Jay Prakash — Full-Stack Developer & AI/ML" />
 </a>
 
 <!-- Animated Typing Subtitle -->
@@ -20,21 +20,23 @@
   <a href="https://github.com/jayprakashkkk"><img src="https://komarev.com/ghpvc/?username=jayprakashkkk&color=7c3aed&style=for-the-badge&label=VIEWS" alt="Profile Views" /></a>
 </p>
 
-<img src="./assets/wave-divider.svg" width="100%" alt="Animated Wave Divider" />
+<img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
 
 <!-- 01 // ABOUT ME -->
 <img src="./assets/section-about.svg" width="100%" alt="01 About Me & Developer Profile" />
 <img src="./assets/terminal-about.svg?v=2" width="100%" alt="Jay Prakash Developer Terminal Card" />
 <img src="./assets/dev-workflow.svg" width="100%" alt="Engineering Workflow Pipeline" />
 
-<img src="./assets/wave-divider.svg" width="100%" alt="Animated Wave Divider" />
+<img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
 
 <!-- 02 // TECH ARSENAL & ENGINEERING PILLARS -->
 <img src="./assets/section-stack.svg" width="100%" alt="02 Tech Arsenal & Engineering Pillars" />
 <img src="./assets/focus-areas.svg" width="100%" alt="Core Engineering Pillars" />
 <img src="./assets/tech-matrix.svg?v=2" width="100%" alt="Tech Arsenal Logo Grid" />
+<br />
+<img src="./assets/tech-marquee.svg?v=1" width="100%" alt="Animated Scrolling Tech Stack Marquee" />
 
-<img src="./assets/wave-divider.svg" width="100%" alt="Animated Wave Divider" />
+<img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
 
 <!-- 03 // FEATURED REPOSITORIES & HIGHLIGHTS -->
 <img src="./assets/section-projects.svg" width="100%" alt="03 Featured Repositories & Live Demos" />
@@ -106,7 +108,7 @@
 
 <div align="center">
 
-<img src="./assets/wave-divider.svg" width="100%" alt="Animated Wave Divider" />
+<img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
 
 <!-- 04 // GITHUB TELEMETRY & LIVE STATISTICS -->
 <img src="./assets/section-stats.svg" width="100%" alt="04 GitHub Telemetry & Live Statistics" />
@@ -115,7 +117,7 @@
 <br />
 
 <!-- Animated Telemetry Pulse Strip -->
-<img src="./assets/telemetry-pulse.svg?v=1" width="100%" alt="Live Telemetry Stream" />
+<img src="./assets/telemetry-pulse.svg?v=3" width="100%" alt="Live Telemetry Stream" />
 
 <br />
 
@@ -141,7 +143,7 @@
 </div>
 
 <!-- Animated Activity Radar Header -->
-<img src="./assets/activity-radar.svg?v=1" width="100%" alt="Live Recent Activity Radar" />
+<img src="./assets/activity-radar.svg?v=3" width="100%" alt="Live Recent Activity Radar" />
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
