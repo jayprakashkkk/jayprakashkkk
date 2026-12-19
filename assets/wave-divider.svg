@@ -1,22 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 14" width="1200" height="14" role="img" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-hidden="true">
   <defs>
     <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="15%" stop-color="#38bdf8" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="1"/>
-      <stop offset="85%" stop-color="#ec4899" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="18%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="1" />
+      <stop offset="82%" stop-color="#ec4899" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="pulseDot" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
-      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    <linearGradient id="divGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0" />
+      <stop offset="25%" stop-color="#a855f7" stop-opacity="0.55" />
+      <stop offset="75%" stop-color="#22d3ee" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="pulseDot1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
     </radialGradient>
+    <radialGradient id="pulseDot2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="45%" stop-color="#ec4899" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glowD" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="2.8" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
-  <line x1="10" y1="7" x2="1190" y2="7" stroke="url(#divGrad)" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="60" cy="7" r="5" fill="url(#pulseDot)">
-    <animate attributeName="cx" values="60;1140;60" dur="5s" repeatCount="indefinite"/>
+  <!-- Primary Neon Line -->
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divGrad)" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
+
+  <!-- Dual Traveling Laser Pulses -->
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="180 1000" filter="url(#glowD)">
+    <animate attributeName="stroke-dashoffset" from="1180" to="0" dur="3.2s" repeatCount="indefinite" />
+  </line>
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divGrad2)" stroke-width="2" stroke-linecap="round" stroke-dasharray="140 1040" filter="url(#glowD)">
+    <animate attributeName="stroke-dashoffset" from="0" to="1180" dur="4s" repeatCount="indefinite" />
+  </line>
+
+  <!-- Opposing Glowing Orbs -->
+  <circle cx="80" cy="14" r="6" fill="url(#pulseDot1)" filter="url(#glowD)">
+    <animate attributeName="cx" values="60;1140;60" dur="4.2s" repeatCount="indefinite" />
   </circle>
-  <polygon points="600,2 605,7 600,12 595,7" fill="#8b5cf6"/>
+  <circle cx="1120" cy="14" r="6" fill="url(#pulseDot2)" filter="url(#glowD)">
+    <animate attributeName="cx" values="1140;60;1140" dur="4.2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Central Pulsing Diamond Star -->
+  <g transform="translate(600, 14)" filter="url(#glowD)">
+    <polygon points="0,-9 9,0 0,9 -9,0" fill="#0b1120" stroke="#c084fc" stroke-width="1.6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite" />
+    </polygon>
+    <circle cx="0" cy="0" r="3" fill="#38bdf8">
+      <animate attributeName="r" values="2;4.2;2" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
 </svg>
