@@ -20,14 +20,14 @@
   <a href="https://github.com/jayprakashkkk"><img src="https://komarev.com/ghpvc/?username=jayprakashkkk&color=7c3aed&style=for-the-badge&label=VIEWS" alt="Profile Views" /></a>
 </p>
 
-<img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
+<img src="./assets/wave-divider.svg?v=4" width="100%" alt="Animated Wave Divider" />
 
 <!-- 01 // ABOUT ME -->
 <img src="./assets/section-about.svg" width="100%" alt="01 About Me & Developer Profile" />
 <img src="./assets/terminal-about.svg?v=2" width="100%" alt="Jay Prakash Developer Terminal Card" />
 <img src="./assets/dev-workflow.svg" width="100%" alt="Engineering Workflow Pipeline" />
 
-<img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
+<img src="./assets/wave-divider.svg?v=4" width="100%" alt="Animated Wave Divider" />
 
 <!-- 02 // TECH ARSENAL & ENGINEERING PILLARS -->
 <img src="./assets/section-stack.svg" width="100%" alt="02 Tech Arsenal & Engineering Pillars" />
@@ -36,7 +36,7 @@
 <br />
 <img src="./assets/tech-marquee.svg?v=1" width="100%" alt="Animated Scrolling Tech Stack Marquee" />
 
-<img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
+<img src="./assets/wave-divider.svg?v=4" width="100%" alt="Animated Wave Divider" />
 
 <!-- 03 // FEATURED REPOSITORIES & HIGHLIGHTS -->
 <img src="./assets/section-projects.svg" width="100%" alt="03 Featured Repositories & Live Demos" />
@@ -77,7 +77,7 @@
   <a href="https://github.com/jayprakashkkk/Sadbhavna_files"><img src="https://img.shields.io/badge/💻_Code-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="Sadbhavna Mart Repo" /></a>
 </p>
 
-<img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
+<img src="./assets/wave-divider.svg?v=4" width="100%" alt="Animated Wave Divider" />
 
 <!-- 04 // GITHUB TELEMETRY & LIVE STATISTICS -->
 <img src="./assets/section-stats.svg" width="100%" alt="04 GitHub Telemetry & Live Statistics" />
