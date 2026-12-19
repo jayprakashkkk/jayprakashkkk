@@ -1,75 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Jay Prakash Animated Footer Wave">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Jay Prakash Animated 3D Footer Wave">
   <defs>
-    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b14"/>
-      <stop offset="50%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#131129"/>
+    <radialGradient id="fBg" cx="50%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#111c36" />
+      <stop offset="55%" stop-color="#070b14" />
+      <stop offset="100%" stop-color="#02040a" />
+    </radialGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.35" />
     </linearGradient>
-    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.22"/>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.4" />
     </linearGradient>
-    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18"/>
-      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.18"/>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
     </linearGradient>
-    <linearGradient id="quoteGrad" x1="0%" y1="0%" x2="200%" y2="0%">
-      <stop offset="0%" stop-color="#7dd3fc"/>
-      <stop offset="50%" stop-color="#d8b4fe"/>
-      <stop offset="100%" stop-color="#7dd3fc"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="-1 0" dur="6s" repeatCount="indefinite"/>
-    </linearGradient>
-    <clipPath id="footerClip">
-      <rect width="1200" height="170" rx="16" ry="16"/>
+    <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="fClip">
+      <rect x="2" y="2" width="1196" height="166" rx="16" />
     </clipPath>
   </defs>
 
   <style>
-    .quote {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 21px;
-      font-weight: 700;
-      font-style: italic;
-    }
-    .cta {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 13.5px;
-      fill: #94a3b8;
-      letter-spacing: 0.4px;
-    }
+    .fQuote { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 20px; font-weight: 800; font-style: italic; fill: #f8fafc; letter-spacing: 0.4px; }
+    .fSub { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 700; fill: #94a3b8; letter-spacing: 0.8px; }
   </style>
 
-  <g clip-path="url(#footerClip)">
-    <rect width="1200" height="170" fill="url(#footerBg)"/>
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="1200" height="170" fill="url(#fBg)" />
 
-    <!-- Twinkling Stars -->
-    <circle cx="140" cy="36" r="1.8" fill="#7dd3fc">
-      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="310" cy="24" r="1.4" fill="#e2e8f0">
-      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="910" cy="30" r="2" fill="#d8b4fe">
-      <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1075" cy="48" r="1.6" fill="#f472b6">
-      <animate attributeName="opacity" values="0.85;0.15;0.85" dur="2.9s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Animated Seamless Waves -->
-    <path d="M0,108 C150,74 300,142 450,108 C600,74 750,142 900,108 C1050,74 1200,142 1350,108 C1500,74 1650,142 1800,108 C1950,74 2100,142 2250,108 L2400,108 L2400,170 L0,170 Z" fill="url(#fWave1)">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9s" repeatCount="indefinite"/>
+    <!-- Animated Multi-Layer 3D Neon Waves -->
+    <path fill="url(#wave1)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,108 C220,72 420,142 640,104 C860,68 1020,136 1200,98 L1200,170 L0,170 Z;
+                M0,98 C240,136 440,68 660,112 C880,144 1040,76 1200,108 L1200,170 L0,170 Z;
+                M0,108 C220,72 420,142 640,104 C860,68 1020,136 1200,98 L1200,170 L0,170 Z" />
     </path>
-    <path d="M0,122 C200,150 400,92 600,122 C800,150 1000,92 1200,122 C1400,150 1600,92 1800,122 C2000,150 2200,92 2400,122 L2400,170 L0,170 Z" fill="url(#fWave2)">
-      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="13s" repeatCount="indefinite"/>
+    <path fill="url(#wave2)">
+      <animate attributeName="d" dur="5.4s" repeatCount="indefinite"
+        values="M0,126 C200,150 380,96 600,128 C820,154 1000,94 1200,122 L1200,170 L0,170 Z;
+                M0,118 C220,92 420,148 640,118 C860,92 1020,146 1200,116 L1200,170 L0,170 Z;
+                M0,126 C200,150 380,96 600,128 C820,154 1000,94 1200,122 L1200,170 L0,170 Z" />
     </path>
 
-    <!-- Center Quote & CTA -->
-    <text x="600" y="64" text-anchor="middle" class="quote" fill="url(#quoteGrad)">“First, solve the problem. Then, write the code.”</text>
-    <text x="600" y="96" text-anchor="middle" class="cta">⭐ Star a repository if my projects helped or inspired you • Built by Jay Prakash</text>
+    <!-- Rising Neon Particles -->
+    <g filter="url(#fGlow)">
+      <circle cx="140" cy="150" r="2.2" fill="#38bdf8">
+        <animate attributeName="cy" values="160;18" dur="6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;0" dur="6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="340" cy="150" r="1.9" fill="#c084fc">
+        <animate attributeName="cy" values="160;22" dur="7.2s" begin="-2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.95;0" dur="7.2s" begin="-2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="860" cy="150" r="2.1" fill="#ec4899">
+        <animate attributeName="cy" values="160;20" dur="6.5s" begin="-1.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;0" dur="6.5s" begin="-1.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1060" cy="150" r="2.2" fill="#22d3ee">
+        <animate attributeName="cy" values="160;24" dur="5.8s" begin="-3s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;0" dur="5.8s" begin="-3s" repeatCount="indefinite" />
+      </circle>
+    </g>
 
-    <rect x="1" y="1" width="1198" height="168" rx="16" ry="16" fill="none" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.2"/>
+    <!-- Top Laser Border Sweep -->
+    <line x1="20" y1="6" x2="1180" y2="6" stroke="url(#fLine)" stroke-width="2.4" stroke-dasharray="220 960" filter="url(#fGlow)">
+      <animate attributeName="stroke-dashoffset" from="1180" to="0" dur="3.6s" repeatCount="indefinite" />
+    </line>
+
+    <!-- Quote & Credit -->
+    <text x="600" y="64" text-anchor="middle" class="fQuote">“First, solve the problem. Then, write the code.”</text>
+    <text x="600" y="92" text-anchor="middle" class="fSub">⭐  Star a repository if my projects helped or inspired you  •  Built by Jay Prakash</text>
   </g>
+
+  <rect x="2" y="2" width="1196" height="166" rx="16" fill="none" stroke="url(#fLine)" stroke-opacity="0.45" stroke-width="1.3" />
 </svg>
