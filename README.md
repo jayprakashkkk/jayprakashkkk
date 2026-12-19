@@ -41,72 +41,41 @@
 <!-- 03 // FEATURED REPOSITORIES & HIGHLIGHTS -->
 <img src="./assets/section-projects.svg" width="100%" alt="03 Featured Repositories & Live Demos" />
 
-</div>
+<p align="center">
+  <a href="https://github.com/jayprakashkkk/Atmos-Weather"><img src="./assets/proj-atmos.svg" width="49%" alt="Atmos Weather Showcase" /></a>
+  <a href="https://github.com/jayprakashkkk/CampUslnf"><img src="./assets/proj-campus-ongoing.svg" width="49%" alt="CampUs Ongoing Showcase" /></a>
+</p>
+<p align="center">
+  <a href="https://weatheratmos.pages.dev/"><img src="https://img.shields.io/badge/🚀_Atmos_Live-0ea5e9?style=for-the-badge" alt="Atmos Weather Live Demo" /></a>
+  <a href="https://github.com/jayprakashkkk/Atmos-Weather"><img src="https://img.shields.io/badge/💻_Code-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="Atmos Weather Repo" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://campuslnf.pages.dev/"><img src="https://img.shields.io/badge/🚀_CampUs_Live-16a34a?style=for-the-badge" alt="CampUs Live Demo" /></a>
+  <a href="https://github.com/jayprakashkkk/CampUslnf"><img src="https://img.shields.io/badge/💻_Code-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="CampUs Repo" /></a>
+</p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/jayprakashkkk/Atmos-Weather">
-        <img src="./assets/proj-atmos.svg" width="100%" alt="Atmos Weather Showcase" />
-      </a>
-      <p>
-        <a href="https://weatheratmos.pages.dev/"><img src="https://img.shields.io/badge/🚀_Live_Demo-0ea5e9?style=for-the-badge" alt="Atmos Weather Live Demo" /></a>
-        <a href="https://github.com/jayprakashkkk/Atmos-Weather"><img src="https://img.shields.io/badge/💻_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Atmos Weather Repo" /></a>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/jayprakashkkk/CampUslnf">
-        <img src="./assets/proj-campus-ongoing.svg" width="100%" alt="CampUs Ongoing Showcase" />
-      </a>
-      <p>
-        <a href="https://campuslnf.pages.dev/"><img src="https://img.shields.io/badge/🚀_Live_Demo-16a34a?style=for-the-badge" alt="CampUs Live Demo" /></a>
-        <a href="https://github.com/jayprakashkkk/CampUslnf"><img src="https://img.shields.io/badge/💻_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="CampUs Repo" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/jayprakashkkk/Quizpro">
-        <img src="./assets/proj-quizpro.svg" width="100%" alt="Quiz Pro Showcase" />
-      </a>
-      <p>
-        <a href="https://tryquiz.pages.dev/"><img src="https://img.shields.io/badge/🚀_Live_Demo-9333ea?style=for-the-badge" alt="Quiz Pro Live Demo" /></a>
-        <a href="https://github.com/jayprakashkkk/Quizpro"><img src="https://img.shields.io/badge/💻_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Quiz Pro Repo" /></a>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/jayprakashkkk/Taskly-To-Do-List">
-        <img src="./assets/proj-taskly.svg" width="100%" alt="Taskly Showcase" />
-      </a>
-      <p>
-        <a href="https://dotask.pages.dev/"><img src="https://img.shields.io/badge/🚀_Live_Demo-0d9488?style=for-the-badge" alt="Taskly Live Demo" /></a>
-        <a href="https://github.com/jayprakashkkk/Taskly-To-Do-List"><img src="https://img.shields.io/badge/💻_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Taskly Repo" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/jayprakashkkk/NOVA-PRO-Calculator">
-        <img src="./assets/proj-nova.svg" width="100%" alt="Nova Pro Calculator Showcase" />
-      </a>
-      <p>
-        <a href="https://novacal.pages.dev/"><img src="https://img.shields.io/badge/🚀_Live_Demo-db2777?style=for-the-badge" alt="Nova Pro Calculator Live Demo" /></a>
-        <a href="https://github.com/jayprakashkkk/NOVA-PRO-Calculator"><img src="https://img.shields.io/badge/💻_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Nova Pro Calculator Repo" /></a>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/jayprakashkkk/Sadbhavna_files">
-        <img src="./assets/proj-sadbhavna.svg" width="100%" alt="Sadbhavna Mart Showcase" />
-      </a>
-      <p>
-        <a href="https://sadbhavnamart.pages.dev/"><img src="https://img.shields.io/badge/🚀_Live_Demo-d97706?style=for-the-badge" alt="Sadbhavna Mart Live Demo" /></a>
-        <a href="https://github.com/jayprakashkkk/Sadbhavna_files"><img src="https://img.shields.io/badge/💻_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Sadbhavna Mart Repo" /></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/jayprakashkkk/Quizpro"><img src="./assets/proj-quizpro.svg" width="49%" alt="Quiz Pro Showcase" /></a>
+  <a href="https://github.com/jayprakashkkk/Taskly-To-Do-List"><img src="./assets/proj-taskly.svg" width="49%" alt="Taskly Showcase" /></a>
+</p>
+<p align="center">
+  <a href="https://tryquiz.pages.dev/"><img src="https://img.shields.io/badge/🚀_QuizPro_Live-9333ea?style=for-the-badge" alt="Quiz Pro Live Demo" /></a>
+  <a href="https://github.com/jayprakashkkk/Quizpro"><img src="https://img.shields.io/badge/💻_Code-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="Quiz Pro Repo" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://dotask.pages.dev/"><img src="https://img.shields.io/badge/🚀_Taskly_Live-0d9488?style=for-the-badge" alt="Taskly Live Demo" /></a>
+  <a href="https://github.com/jayprakashkkk/Taskly-To-Do-List"><img src="https://img.shields.io/badge/💻_Code-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="Taskly Repo" /></a>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/jayprakashkkk/NOVA-PRO-Calculator"><img src="./assets/proj-nova.svg" width="49%" alt="Nova Pro Calculator Showcase" /></a>
+  <a href="https://github.com/jayprakashkkk/Sadbhavna_files"><img src="./assets/proj-sadbhavna.svg" width="49%" alt="Sadbhavna Mart Showcase" /></a>
+</p>
+<p align="center">
+  <a href="https://novacal.pages.dev/"><img src="https://img.shields.io/badge/🚀_Nova_Live-db2777?style=for-the-badge" alt="Nova Pro Calculator Live Demo" /></a>
+  <a href="https://github.com/jayprakashkkk/NOVA-PRO-Calculator"><img src="https://img.shields.io/badge/💻_Code-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="Nova Pro Calculator Repo" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://sadbhavnamart.pages.dev/"><img src="https://img.shields.io/badge/🚀_Sadbhavna_Live-d97706?style=for-the-badge" alt="Sadbhavna Mart Live Demo" /></a>
+  <a href="https://github.com/jayprakashkkk/Sadbhavna_files"><img src="https://img.shields.io/badge/💻_Code-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="Sadbhavna Mart Repo" /></a>
+</p>
 
 <img src="./assets/wave-divider.svg?v=3" width="100%" alt="Animated Wave Divider" />
 
@@ -114,26 +83,14 @@
 <img src="./assets/section-stats.svg" width="100%" alt="04 GitHub Telemetry & Live Statistics" />
 <img src="./assets/achievements.svg" width="100%" alt="Jay's Developer Achievements & Milestones" />
 
-<br />
-
 <!-- Animated Telemetry Pulse Strip -->
 <img src="./assets/telemetry-pulse.svg?v=3" width="100%" alt="Live Telemetry Stream" />
-
-<br />
 
 <!-- Self-Hosted Live GitHub Metrics (Never Goes Down) -->
 <img src="./assets/github-metrics.svg" width="100%" alt="Jay Prakash Live GitHub Metrics" />
 
-<br />
-
-<!-- Live Animated Contribution Snake -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
-
-<br />
+<!-- Live Animated Contribution Snake (Forced Dark Theme) -->
+<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jayprakashkkk/jayprakashkkk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 <!-- GitHub Streak Stats -->
 <p>
@@ -147,13 +104,10 @@
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-<h3>⏱️ Weekly Coding Breakdown</h3>
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
 <div align="center">
-
-<br />
 
 <img src="./assets/footer-wave.svg?v=2" width="100%" alt="Jay Prakash Animated Footer Wave" />
 
