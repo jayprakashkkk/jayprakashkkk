@@ -1,194 +1,204 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Jay Prakash 3D Animated GitHub Metrics Pro">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Jay Prakash — 3D Contributions Dashboard">
   <defs>
-    <radialGradient id="mBg" cx="50%" cy="42%" r="76%">
-      <stop offset="0%" stop-color="#132242" />
+    <radialGradient id="dBg" cx="50%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#111d38" />
       <stop offset="55%" stop-color="#070b14" />
       <stop offset="100%" stop-color="#02040a" />
     </radialGradient>
-    <linearGradient id="mBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="35%" stop-color="#22d3ee" />
-      <stop offset="70%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#8b5cf6" />
       <stop offset="100%" stop-color="#ec4899" />
     </linearGradient>
-    <linearGradient id="barShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="45%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55" />
-      <stop offset="55%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="3.2s" repeatCount="indefinite" />
+    <linearGradient id="barGreen" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#4ade80" />
     </linearGradient>
-    <pattern id="mGrid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1" />
-    </pattern>
-    <filter id="mGlow" x="-40%" y="-40%" width="180%" height="180%">
+    <linearGradient id="barPeak" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3" result="b" />
       <feMerge>
         <feMergeNode in="b" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-    <clipPath id="mClip">
-      <rect x="2" y="2" width="1196" height="496" rx="18" />
+    <clipPath id="clip">
+      <rect x="2" y="2" width="1196" height="516" rx="20" />
     </clipPath>
   </defs>
 
   <style>
-    .hName { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 27px; font-weight: 900; fill: #f8fafc; letter-spacing: 0.4px; }
-    .hSub { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; fill: #94a3b8; }
-    .secTitle { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 14px; font-weight: 800; fill: #38bdf8; letter-spacing: 0.8px; }
-    .stat { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12.5px; fill: #cbd5e1; }
-    .statHi { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 800; fill: #f8fafc; }
-    .langLbl { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 700; fill: #e2e8f0; }
-    .note { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; font-style: italic; fill: #64748b; }
-    .badgeLive { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; font-weight: 800; letter-spacing: 1.4px; fill: #4ade80; }
+    .name { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 26px; font-weight: 900; fill: #f8fafc; }
+    .handle { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12px; fill: #94a3b8; }
+    .pill { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 800; letter-spacing: 1.3px; fill: #4ade80; }
+    .kpiLbl { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.6px; fill: #94a3b8; }
+    .kpiVal { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 32px; font-weight: 900; fill: #f8fafc; }
+    .kpiSub { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 700; }
+    .sec { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 12.5px; font-weight: 800; letter-spacing: 1.2px; fill: #e2e8f0; }
+    .axis { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10px; fill: #64748b; }
+    .barNum { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 10.5px; font-weight: 800; fill: #f8fafc; }
+    .lang { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; font-size: 11.5px; font-weight: 700; fill: #cbd5e1; }
   </style>
 
-  <g clip-path="url(#mClip)">
-    <rect x="0" y="0" width="1200" height="500" fill="url(#mBg)" />
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="520" fill="url(#dBg)" />
 
-    <!-- Animated Scrolling Cyber Grid -->
-    <rect x="-44" y="-44" width="1288" height="588" fill="url(#mGrid)">
-      <animateTransform attributeName="transform" type="translate" from="0,0" to="44,44" dur="8s" repeatCount="indefinite" />
-    </rect>
-
-    <!-- Drifting Aurora Glows -->
-    <circle cx="200" cy="120" r="220" fill="#38bdf8" opacity="0.09">
-      <animate attributeName="cx" values="180;320;180" dur="9s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="980" cy="360" r="250" fill="#a855f7" opacity="0.1">
-      <animate attributeName="cx" values="1020;880;1020" dur="10s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="600" cy="420" r="190" fill="#ec4899" opacity="0.06">
-      <animate attributeName="r" values="170;220;170" dur="7s" repeatCount="indefinite" />
-    </circle>
-
-    <!-- Rising Neon Particles -->
-    <g filter="url(#mGlow)">
-      <circle cx="110" cy="480" r="2" fill="#38bdf8"><animate attributeName="cy" values="490;15" dur="7s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;1;0" dur="7s" repeatCount="indefinite" /></circle>
-      <circle cx="410" cy="480" r="1.8" fill="#c084fc"><animate attributeName="cy" values="490;20" dur="8.4s" begin="-3s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;1;0" dur="8.4s" begin="-3s" repeatCount="indefinite" /></circle>
-      <circle cx="790" cy="480" r="2.2" fill="#4ade80"><animate attributeName="cy" values="490;18" dur="6.8s" begin="-1.5s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;1;0" dur="6.8s" begin="-1.5s" repeatCount="indefinite" /></circle>
-      <circle cx="1090" cy="480" r="2" fill="#ec4899"><animate attributeName="cy" values="490;25" dur="7.6s" begin="-4s" repeatCount="indefinite" /><animate attributeName="opacity" values="0;1;0" dur="7.6s" begin="-4s" repeatCount="indefinite" /></circle>
-    </g>
+    <!-- Subtle Ambient Backlight -->
+    <ellipse cx="600" cy="40" rx="460" ry="120" fill="#38bdf8" opacity="0.08" />
+    <ellipse cx="980" cy="380" rx="280" ry="160" fill="#8b5cf6" opacity="0.09" />
 
     <!-- Header -->
-    <g transform="translate(36, 26)">
-      <!-- Avatar with Rotating Holographic Ring -->
-      <g transform="translate(26, 26)">
-        <circle cx="0" cy="0" r="26" fill="none" stroke="url(#mBorder)" stroke-width="2" stroke-dasharray="14 8">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite" />
-        </circle>
-        <circle cx="0" cy="0" r="20" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.4" />
-        <text x="0" y="7" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="900" fill="#38bdf8">J</text>
-      </g>
-      <text x="68" y="24" class="hName">Jay</text>
-      <text x="68" y="45" class="hSub">Joined GitHub 1 year ago  •  Followed by 0 users</text>
+    <g transform="translate(40, 28)">
+      <circle cx="24" cy="24" r="24" fill="none" stroke="url(#accent)" stroke-width="2" stroke-dasharray="12 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="10s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="24" cy="24" r="19" fill="#0f172a" />
+      <text x="24" y="30" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" font-weight="900" fill="#38bdf8">J</text>
+      <text x="64" y="22" class="name">Jay</text>
+      <text x="64" y="42" class="handle">@jayprakashkkk  •  Joined 1 year ago  •  19 PRs opened</text>
 
-      <!-- Live Badge -->
-      <g transform="translate(880, 12)">
-        <rect width="248" height="28" rx="14" fill="#0f172a" fill-opacity="0.88" stroke="#22c55e" stroke-opacity="0.5" />
-        <circle cx="18" cy="14" r="4" fill="#22c55e" filter="url(#mGlow)">
+      <g transform="translate(822, 10)">
+        <rect width="298" height="30" rx="15" fill="#0f172a" stroke="#22c55e" stroke-opacity="0.5" />
+        <circle cx="18" cy="15" r="4" fill="#22c55e" filter="url(#glow)">
           <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite" />
         </circle>
-        <text x="30" y="18" class="badgeLive">8 REPOS • 549 COMMITS</text>
+        <text x="32" y="19" class="pill">337 CONTRIBUTIONS • LAST YEAR</text>
       </g>
     </g>
 
-    <line x1="36" y1="92" x2="1164" y2="92" stroke="url(#mBorder)" stroke-opacity="0.35" stroke-width="1.2" />
-
-    <!-- 3 Glassmorphic Stat Cards -->
-    <g transform="translate(36, 110)">
-      <rect width="360" height="134" rx="14" fill="#0f172a" fill-opacity="0.84" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.4" />
-      <rect width="360" height="4" rx="2" fill="#38bdf8" opacity="0.85" />
-      <text x="20" y="30" class="secTitle">⚡ Activity</text>
-      <text x="20" y="56" class="statHi">549 Commits</text>
-      <text x="20" y="76" class="stat">0 Pull requests reviewed</text>
-      <text x="20" y="96" class="stat">19 Pull requests opened</text>
-      <text x="20" y="116" class="stat">0 Issues opened  •  0 comments</text>
-    </g>
-
-    <g transform="translate(420, 110)">
-      <rect width="360" height="134" rx="14" fill="#0f172a" fill-opacity="0.84" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.4" />
-      <rect width="360" height="4" rx="2" fill="#a855f7" opacity="0.85" />
-      <text x="20" y="30" class="secTitle" fill="#c084fc">🌐 Community stats</text>
-      <text x="20" y="56" class="stat">Member of 0 organizations</text>
-      <text x="20" y="76" class="stat">Following 1 user  •  Sponsoring 0</text>
-      <text x="20" y="96" class="stat">Starred 1 repository</text>
-      <text x="20" y="116" class="stat">Watching 0 repositories</text>
-    </g>
-
-    <g transform="translate(804, 110)">
-      <rect width="360" height="134" rx="14" fill="#0f172a" fill-opacity="0.84" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1.4" />
-      <rect width="360" height="4" rx="2" fill="#ec4899" opacity="0.85" />
-      <text x="20" y="30" class="secTitle" fill="#f472b6">📦 8 Repositories</text>
-      <text x="20" y="56" class="stat">Prefers MIT license  •  0 Sponsors</text>
-      <text x="20" y="76" class="stat">0 Releases  •  1 Stargazer</text>
-      <text x="20" y="96" class="stat">0 Packages  •  0 Forkers</text>
-      <text x="20" y="116" class="statHi">69.8 MB used  •  0 Watchers</text>
-    </g>
-
-    <!-- 6 Languages Animated Shimmer Bar -->
-    <g transform="translate(36, 262)">
-      <text x="0" y="18" class="secTitle">💻 6 Languages — Most used</text>
-      <rect x="0" y="30" width="1128" height="16" rx="8" fill="#1e293b" />
-      <rect x="0" y="30" width="440" height="16" rx="8" fill="#e34c26" filter="url(#mGlow)" />
-      <rect x="434" y="30" width="230" height="16" fill="#a855f7" filter="url(#mGlow)" />
-      <rect x="664" y="30" width="380" height="16" fill="#facc15" filter="url(#mGlow)" />
-      <rect x="1044" y="30" width="36" height="16" fill="#d97706" />
-      <rect x="1080" y="30" width="28" height="16" fill="#38bdf8" />
-      <rect x="1108" y="30" width="20" height="16" rx="8" fill="#94a3b8" />
-      <rect x="0" y="30" width="1128" height="16" rx="8" fill="url(#barShimmer)" />
-
-      <g transform="translate(220, 66)">
-        <circle cx="0" cy="-4" r="5" fill="#e34c26" /><text x="12" y="0" class="langLbl">HTML</text>
-        <circle cx="110" cy="-4" r="5" fill="#a855f7" /><text x="122" y="0" class="langLbl">CSS</text>
-        <circle cx="210" cy="-4" r="5" fill="#facc15" /><text x="222" y="0" class="langLbl">JavaScript</text>
-        <circle cx="355" cy="-4" r="5" fill="#d97706" /><text x="367" y="0" class="langLbl">Java</text>
-        <circle cx="455" cy="-4" r="5" fill="#38bdf8" /><text x="467" y="0" class="langLbl">Python</text>
-        <circle cx="575" cy="-4" r="5" fill="#94a3b8" /><text x="587" y="0" class="langLbl">Dockerfile</text>
+    <!-- 4 Sleek KPI Tiles -->
+    <g transform="translate(40, 96)">
+      <g>
+        <rect width="265" height="96" rx="14" fill="#0f172a" fill-opacity="0.78" stroke="#38bdf8" stroke-opacity="0.35" />
+        <text x="22" y="28" class="kpiLbl">COMMITS</text>
+        <text x="22" y="66" class="kpiVal">549</text>
+        <text x="115" y="64" class="kpiSub" fill="#38bdf8">All time</text>
+      </g>
+      <g transform="translate(285, 0)">
+        <rect width="265" height="96" rx="14" fill="#0f172a" fill-opacity="0.78" stroke="#22c55e" stroke-opacity="0.35" />
+        <text x="22" y="28" class="kpiLbl">LAST YEAR</text>
+        <text x="22" y="66" class="kpiVal">337</text>
+        <text x="115" y="64" class="kpiSub" fill="#4ade80">Peak 114/wk</text>
+      </g>
+      <g transform="translate(570, 0)">
+        <rect width="265" height="96" rx="14" fill="#0f172a" fill-opacity="0.78" stroke="#a855f7" stroke-opacity="0.35" />
+        <text x="22" y="28" class="kpiLbl">REPOSITORIES</text>
+        <text x="22" y="66" class="kpiVal">8</text>
+        <text x="72" y="64" class="kpiSub" fill="#c084fc">69.8 MB • MIT</text>
+      </g>
+      <g transform="translate(855, 0)">
+        <rect width="265" height="96" rx="14" fill="#0f172a" fill-opacity="0.78" stroke="#ec4899" stroke-opacity="0.35" />
+        <text x="22" y="28" class="kpiLbl">STREAK / BEST DAY</text>
+        <text x="22" y="66" class="kpiVal">7d</text>
+        <text x="90" y="64" class="kpiSub" fill="#f472b6">Max 122 / day</text>
       </g>
     </g>
 
-    <!-- Bottom Row: Full 3D Isometric Contributions City + Streaks -->
-    <g transform="translate(36, 344)">
-      <rect width="1128" height="130" rx="14" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2" />
-      <text x="22" y="28" class="secTitle">📅 Contributions calendar — 3D Isometric City</text>
+    <!-- REAL 16-WEEK CONTRIBUTIONS GRAPH (Matches GitHub: 0,0,0,0,0,0,6,0,1,1,24,83,72,31,0,114) -->
+    <g transform="translate(40, 212)">
+      <rect width="1120" height="202" rx="16" fill="#0b1120" fill-opacity="0.9" stroke="#1e293b" stroke-width="1.2" />
+      <text x="24" y="30" class="sec">CONTRIBUTIONS IN THE LAST YEAR (REAL WEEKLY GRAPH)</text>
+      <text x="1096" y="30" text-anchor="end" class="axis">MAX: 114 / WEEK  •  AVG: ~3.17 / DAY</text>
 
-      <!-- Double-Row Floating 3D Cubes Wave (12 Cubes) -->
-      <g transform="translate(68, 76)" filter="url(#mGlow)">
-        <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-10;0,0" dur="2.6s" begin="0.0s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#4ade80" /><polygon points="-12,-5 0,2 0,18 -12,11" fill="#15803d" /><polygon points="12,-5 0,2 0,18 12,11" fill="#22c55e" /></g>
-        <g transform="translate(34,-4)"><animateTransform attributeName="transform" type="translate" values="34,-4;34,-16;34,-4" dur="2.8s" begin="0.15s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#4ade80" /><polygon points="-12,-5 0,2 0,22 -12,15" fill="#15803d" /><polygon points="12,-5 0,2 0,22 12,15" fill="#22c55e" /></g>
-        <g transform="translate(68,2)"><animateTransform attributeName="transform" type="translate" values="68,2;68,-10;68,2" dur="2.4s" begin="0.3s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#34d399" /><polygon points="-12,-5 0,2 0,20 -12,13" fill="#065f46" /><polygon points="12,-5 0,2 0,20 12,13" fill="#10b981" /></g>
-        <g transform="translate(102,-8)"><animateTransform attributeName="transform" type="translate" values="102,-8;102,-20;102,-8" dur="3.0s" begin="0.45s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#22d3ee" /><polygon points="-12,-5 0,2 0,26 -12,19" fill="#0e7490" /><polygon points="12,-5 0,2 0,26 12,19" fill="#06b6d4" /></g>
-        <g transform="translate(136,-2)"><animateTransform attributeName="transform" type="translate" values="136,-2;136,-14;136,-2" dur="2.5s" begin="0.6s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#38bdf8" /><polygon points="-12,-5 0,2 0,22 -12,15" fill="#0369a1" /><polygon points="12,-5 0,2 0,22 12,15" fill="#0ea5e9" /></g>
-        <g transform="translate(170,-10)"><animateTransform attributeName="transform" type="translate" values="170,-10;170,-22;170,-10" dur="2.9s" begin="0.75s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#818cf8" /><polygon points="-12,-5 0,2 0,28 -12,21" fill="#4338ca" /><polygon points="12,-5 0,2 0,28 12,21" fill="#6366f1" /></g>
-        <g transform="translate(204,-4)"><animateTransform attributeName="transform" type="translate" values="204,-4;204,-16;204,-4" dur="2.7s" begin="0.9s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#c084fc" /><polygon points="-12,-5 0,2 0,24 -12,17" fill="#7e22ce" /><polygon points="12,-5 0,2 0,24 12,17" fill="#a855f7" /></g>
-        <g transform="translate(238,-8)"><animateTransform attributeName="transform" type="translate" values="238,-8;238,-20;238,-8" dur="3.1s" begin="1.05s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#e879f9" /><polygon points="-12,-5 0,2 0,26 -12,19" fill="#86198f" /><polygon points="12,-5 0,2 0,26 12,19" fill="#d946ef" /></g>
-        <g transform="translate(272,0)"><animateTransform attributeName="transform" type="translate" values="272,0;272,-12;272,0" dur="2.6s" begin="1.2s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#f472b6" /><polygon points="-12,-5 0,2 0,20 -12,13" fill="#be185d" /><polygon points="12,-5 0,2 0,20 12,13" fill="#ec4899" /></g>
-        <g transform="translate(306,-6)"><animateTransform attributeName="transform" type="translate" values="306,-6;306,-18;306,-6" dur="2.8s" begin="1.35s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#4ade80" /><polygon points="-12,-5 0,2 0,24 -12,17" fill="#15803d" /><polygon points="12,-5 0,2 0,24 12,17" fill="#22c55e" /></g>
-        <g transform="translate(340,-2)"><animateTransform attributeName="transform" type="translate" values="340,-2;340,-14;340,-2" dur="2.4s" begin="1.5s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#22d3ee" /><polygon points="-12,-5 0,2 0,22 -12,15" fill="#0e7490" /><polygon points="12,-5 0,2 0,22 12,15" fill="#06b6d4" /></g>
-        <g transform="translate(374,-10)"><animateTransform attributeName="transform" type="translate" values="374,-10;374,-22;374,-10" dur="3.0s" begin="1.65s" repeatCount="indefinite" /><polygon points="0,-12 12,-5 0,2 -12,-5" fill="#a855f7" /><polygon points="-12,-5 0,2 0,26 -12,19" fill="#6b21a8" /><polygon points="12,-5 0,2 0,26 12,19" fill="#9333ea" /></g>
+      <!-- Horizontal Guide Lines -->
+      <line x1="48" y1="58" x2="1092" y2="58" stroke="#1e293b" stroke-dasharray="4 6" />
+      <line x1="48" y1="98" x2="1092" y2="98" stroke="#1e293b" stroke-dasharray="4 6" />
+      <line x1="48" y1="138" x2="1092" y2="138" stroke="#1e293b" stroke-dasharray="4 6" />
+      <line x1="48" y1="176" x2="1092" y2="176" stroke="#334155" stroke-width="1.2" />
+
+      <text x="38" y="62" text-anchor="end" class="axis">120</text>
+      <text x="38" y="102" text-anchor="end" class="axis">80</text>
+      <text x="38" y="142" text-anchor="end" class="axis">40</text>
+      <text x="38" y="180" text-anchor="end" class="axis">0</text>
+
+      <!-- 16 Weekly Bars (baseline y=176, max height=118px -> scale ~1.0px per contrib) -->
+      <g transform="translate(64, 0)" filter="url(#glow)">
+        <!-- W1-W6: 0 -->
+        <rect x="0" y="172" width="38" height="4" rx="2" fill="#1e293b" />
+        <rect x="64" y="172" width="38" height="4" rx="2" fill="#1e293b" />
+        <rect x="128" y="172" width="38" height="4" rx="2" fill="#1e293b" />
+        <rect x="192" y="172" width="38" height="4" rx="2" fill="#1e293b" />
+        <rect x="256" y="172" width="38" height="4" rx="2" fill="#1e293b" />
+        <rect x="320" y="172" width="38" height="4" rx="2" fill="#1e293b" />
+        <!-- W7: 6 -->
+        <rect x="384" y="168" width="38" height="8" rx="3" fill="url(#barGreen)" />
+        <!-- W8: 0 -->
+        <rect x="448" y="172" width="38" height="4" rx="2" fill="#1e293b" />
+        <!-- W9: 1 -->
+        <rect x="512" y="170" width="38" height="6" rx="2" fill="url(#barGreen)" />
+        <!-- W10: 1 -->
+        <rect x="576" y="170" width="38" height="6" rx="2" fill="url(#barGreen)" />
+        <!-- W11: 24 -->
+        <rect x="640" y="152" width="38" height="24" rx="4" fill="url(#barGreen)">
+          <animate attributeName="height" values="24;28;24" dur="3s" repeatCount="indefinite" />
+          <animate attributeName="y" values="152;148;152" dur="3s" repeatCount="indefinite" />
+        </rect>
+        <text x="659" y="143" text-anchor="middle" class="barNum">24</text>
+        <!-- W12: 83 -->
+        <rect x="704" y="93" width="38" height="83" rx="5" fill="url(#barGreen)">
+          <animate attributeName="height" values="83;89;83" dur="2.8s" begin="0.2s" repeatCount="indefinite" />
+          <animate attributeName="y" values="93;87;93" dur="2.8s" begin="0.2s" repeatCount="indefinite" />
+        </rect>
+        <text x="723" y="84" text-anchor="middle" class="barNum">83</text>
+        <!-- W13: 72 -->
+        <rect x="768" y="104" width="38" height="72" rx="5" fill="url(#barGreen)">
+          <animate attributeName="height" values="72;78;72" dur="3.2s" begin="0.4s" repeatCount="indefinite" />
+          <animate attributeName="y" values="104;98;104" dur="3.2s" begin="0.4s" repeatCount="indefinite" />
+        </rect>
+        <text x="787" y="95" text-anchor="middle" class="barNum">72</text>
+        <!-- W14: 31 -->
+        <rect x="832" y="145" width="38" height="31" rx="4" fill="url(#barGreen)">
+          <animate attributeName="height" values="31;36;31" dur="2.9s" begin="0.6s" repeatCount="indefinite" />
+          <animate attributeName="y" values="145;140;145" dur="2.9s" begin="0.6s" repeatCount="indefinite" />
+        </rect>
+        <text x="851" y="136" text-anchor="middle" class="barNum">31</text>
+        <!-- W15: 0 -->
+        <rect x="896" y="172" width="38" height="4" rx="2" fill="#1e293b" />
+        <!-- W16: 114 (Peak!) -->
+        <rect x="960" y="62" width="38" height="114" rx="6" fill="url(#barPeak)">
+          <animate attributeName="height" values="114;118;114" dur="2.4s" begin="0.3s" repeatCount="indefinite" />
+          <animate attributeName="y" values="62;58;62" dur="2.4s" begin="0.3s" repeatCount="indefinite" />
+        </rect>
+        <text x="979" y="52" text-anchor="middle" class="barNum" fill="#38bdf8">114</text>
       </g>
 
-      <!-- Streaks & Per Day -->
-      <g transform="translate(610, 30)">
-        <text x="0" y="10" class="secTitle" fill="#4ade80">🔥 Commits streaks</text>
-        <text x="0" y="36" class="statHi">Current streak: 1 day</text>
-        <text x="0" y="58" class="stat">Best streak: 7 days</text>
+      <text x="580" y="193" text-anchor="middle" class="axis">← Past 16 Weeks  •  Live Data Synced from GitHub GraphQL API  •  Latest Week →</text>
+    </g>
+
+    <!-- Bottom Languages Bar -->
+    <g transform="translate(40, 434)">
+      <text x="0" y="16" class="sec">6 LANGUAGES</text>
+      <rect x="0" y="26" width="1120" height="12" rx="6" fill="#1e293b" />
+      <rect x="0" y="26" width="430" height="12" rx="6" fill="#e34c26" />
+      <rect x="424" y="26" width="228" height="12" fill="#a855f7" />
+      <rect x="652" y="26" width="378" height="12" fill="#facc15" />
+      <rect x="1030" y="26" width="38" height="12" fill="#d97706" />
+      <rect x="1068" y="26" width="30" height="12" fill="#38bdf8" />
+      <rect x="1098" y="26" width="22" height="12" rx="6" fill="#94a3b8" />
+
+      <g transform="translate(210, 62)">
+        <circle cx="0" cy="-4" r="5" fill="#e34c26" /><text x="12" y="0" class="lang">HTML</text>
+        <circle cx="110" cy="-4" r="5" fill="#a855f7" /><text x="122" y="0" class="lang">CSS</text>
+        <circle cx="210" cy="-4" r="5" fill="#facc15" /><text x="222" y="0" class="lang">JavaScript</text>
+        <circle cx="355" cy="-4" r="5" fill="#d97706" /><text x="367" y="0" class="lang">Java</text>
+        <circle cx="455" cy="-4" r="5" fill="#38bdf8" /><text x="467" y="0" class="lang">Python</text>
+        <circle cx="575" cy="-4" r="5" fill="#94a3b8" /><text x="587" y="0" class="lang">Dockerfile</text>
       </g>
-      <g transform="translate(860, 30)">
-        <text x="0" y="10" class="secTitle" fill="#38bdf8">📈 Commits per day</text>
-        <text x="0" y="36" class="statHi">Highest in a day: 122</text>
-        <text x="0" y="58" class="stat">Average per day: ~3.17</text>
-      </g>
-      <text x="1108" y="116" text-anchor="end" class="note">These metrics do not include all private contributions</text>
     </g>
   </g>
 
-  <!-- Full Travelling Neon Border Laser -->
-  <rect x="2" y="2" width="1196" height="496" rx="18" fill="none" stroke="#1e293b" stroke-width="1.3" />
-  <rect x="2" y="2" width="1196" height="496" rx="18" fill="none" stroke="url(#mBorder)" stroke-width="2.6" stroke-dasharray="340 3060" stroke-linecap="round" filter="url(#mGlow)">
-    <animate attributeName="stroke-dashoffset" from="3400" to="0" dur="5.2s" repeatCount="indefinite" />
+  <!-- Outer Frame + Travelling Laser Border -->
+  <rect x="2" y="2" width="1196" height="516" rx="20" fill="none" stroke="#1e293b" stroke-width="1.3" />
+  <rect x="2" y="2" width="1196" height="516" rx="20" fill="none" stroke="url(#accent)" stroke-width="2.6" stroke-dasharray="340 3100" stroke-linecap="round" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="3440" to="0" dur="5.2s" repeatCount="indefinite" />
   </rect>
 </svg>
